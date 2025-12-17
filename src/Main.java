@@ -48,7 +48,7 @@ public class Main {
         System.out.println("Всего работников вкомпании - " + Workers);
         var newWorkers = Workers + 94;
         var newHoursOfWork = newWorkers * 8;
-        System.out.println("Если в компании работает " + newWorkers + " человек, то всего" + newHoursOfWork + " часов работы может быть поделено между сотрудниками" );
+        System.out.println("Если в компании работает " + newWorkers + " человек, то всего " + newHoursOfWork + " часов работы может быть поделено между сотрудниками" );
 
     }
 }
